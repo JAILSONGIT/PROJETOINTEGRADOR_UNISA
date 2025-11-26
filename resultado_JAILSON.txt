@@ -1,0 +1,2 @@
+nome_usuario,Acertos,Total
+JAILSON,7,12
